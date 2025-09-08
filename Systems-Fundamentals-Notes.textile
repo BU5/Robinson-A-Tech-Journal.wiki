@@ -52,14 +52,13 @@ Monday, Sept. 8th
      Flash: USB flash drive
 
 *Motherboard*
-
-* Main Points of Interest
-      Processor
-      RAM Slots
-      PCIe Slots
-      I/O Ports
-            - Network
-            - Sound
-            - USB 
-            - Hard Drive
-            - PS2
+|| Main Points of Interest || 
+* Processor
+* RAM Slots
+* PCIe Slots
+* I/O Ports
+       - Network
+       - Sound
+       - USB 
+       - Hard Drive
+       - PS2
