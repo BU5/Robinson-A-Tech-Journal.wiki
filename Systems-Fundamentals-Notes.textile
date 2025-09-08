@@ -1,8 +1,9 @@
- Week 3 
+* Week 3 *
 Monday, Sept. 8th
-**CPU **
+**CPU**
 * Hardware component that runs programs
-* 
+* Arithmetic Logic Unit (ALU)
+* Registers (slots of memory that store data for faster searching)
 
 **Buses**
 * Allows computer components to communicate
