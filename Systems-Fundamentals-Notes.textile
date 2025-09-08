@@ -1,5 +1,6 @@
-* Week 3 *
+*Week 3*
 Monday, Sept. 8th
+
 **CPU**
 * Hardware component that runs programs
 * Arithmetic Logic Unit (ALU)
