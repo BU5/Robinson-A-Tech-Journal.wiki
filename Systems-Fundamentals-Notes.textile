@@ -21,7 +21,7 @@ Monday, Sept. 8th
          But they ust allow time for actions to happen and propogate!
          Overclocking components can be risky
 
-_*Memory Hierarchy*_
+*Memory Hierarchy*
 
 * Registers
 * L1 cache
