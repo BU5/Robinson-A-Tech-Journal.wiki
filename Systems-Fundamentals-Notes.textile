@@ -15,10 +15,10 @@ Monday, Sept. 8th
 
 **Clocks**
 *  Synchronizes the actions of a system
-    * *  Most systems have a master clock to govern everything
-    * * Many hardware actions happen only on clock ticks
-    * * Shorter clock cycles mean faster performance
-         But they ust allow time for actions to happen and propogate!
+      Most systems have a master clock to govern everything
+      Many hardware actions happen only on clock ticks
+      Shorter clock cycles mean faster performance
+         But they use allow time for actions to happen and propagate!
          Overclocking components can be risky
 
 *Memory Hierarchy*
@@ -34,8 +34,8 @@ Monday, Sept. 8th
 
 * Memory that stores frequently-accessed dats
 * Broken into several levels
-   * * L1 - Part of processor
-   * * L2 - Near but not on the processor
+    L1 - Part of processor
+    L2 - Near but not on the processor
 
 *Main Memory*
 
@@ -47,7 +47,7 @@ Monday, Sept. 8th
 
 * Holds data when the program is not running or when the computer is turned off
 * several forms of secondary storage
-   * * disk drive: can be mounted inside the computer or connected to an ecternal port. Data is storedmagnetically
-   * * Optical: CD or DD drive
-   * * Flash: USB flash drive
+    disk drive: can be mounted inside the computer or connected to an ecternal port. Data is storedmagnetically
+    Optical: CD or DD drive
+    Flash: USB flash drive
 
