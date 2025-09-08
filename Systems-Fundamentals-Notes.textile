@@ -47,7 +47,19 @@ Monday, Sept. 8th
 
 * Holds data when the program is not running or when the computer is turned off
 * several forms of secondary storage
-     Disk drive: can be mounted inside the computer or connected to an ecternal port. Data is storedmagnetically
+     Disk drive: can be mounted inside the computer or connected to an external port. Data is stored magnetically.
      Optical: CD or DD drive
      Flash: USB flash drive
 
+*Motherboard*
+
+* Main Points of Interest
+      Processor
+      RAM Slots
+      PCIe Slots
+      I/O Ports
+            - Network
+            - Sound
+            - USB 
+            - Hard Drive
+            - PS2
