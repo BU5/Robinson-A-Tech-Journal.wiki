@@ -13,8 +13,18 @@ Monday, Sept. 8th
 
 **Clocks**
 = Synchronizes the actions of a system
---- Most systems have a master clock to govern everything
---- Many hardware actions happen only on clock ticks
---- Shorter clock cycles mean faster performance
-+++++++ But they ust allow time for actions to happen and propogate!
-+++++++ Overclocking components can be risky
+     Most systems have a master clock to govern everything
+     Many hardware actions happen only on clock ticks
+     Shorter clock cycles mean faster performance
+         But they ust allow time for actions to happen and propogate!
+         Overclocking components can be risky
+
+_*Memory Hierarchy*_
+
+- Registers
+- L1 cache
+- L2 cache 
+- L3 cache
+- RAM
+- Disk storage 
+
