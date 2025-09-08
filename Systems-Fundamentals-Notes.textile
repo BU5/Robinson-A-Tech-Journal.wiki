@@ -30,3 +30,24 @@ Monday, Sept. 8th
 * RAM
 * Disk storage 
 
+*Caches*
+
+* Memory that stores frequently-accessed dats
+* Broken into several levels
+   * * L1 - Part of processor
+   * * L2 - Near but not on the processor
+
+*Main Memory*
+
+* Holds both program instructions and data
+* Volatile - erased when the program terminates or computer is turned off
+* Also called random access memory 
+
+*Second Storage*
+
+* Holds data when the program is not running or when the computer is turned off
+* several forms of secondary storage
+   * * disk drive: can be mounted inside the computer or connected to an ecternal port. Data is storedmagnetically
+   * * Optical: CD or DD drive
+   * * Flash: USB flash drive
+
