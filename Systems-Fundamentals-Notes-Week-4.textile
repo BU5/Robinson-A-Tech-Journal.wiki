@@ -1,6 +1,0 @@
-MEMORY ORGANIZATION
-
-The operating system is responsible for: 
-Tracking used and free memory
-providing memory for new processes
-The OS partitions its memory so that multiple programs can use it
