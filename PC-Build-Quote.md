@@ -10,7 +10,7 @@ On my personal PC in my dorm, I typically
 | Arctic Liquid Freezer III Pro CPU cooling | 1 | $98.99   | Rationale     |
 | MSI b760 Gaming Plus Motherboard  | 1  | $169.99   | Rationale     |
 | Silicon Power 32GB DDR5-6000 Memory  | 1 | $92.97  | Rationale     |
-| Samsung 990 Pro 1TB  | 1 | $89.99   | Rationale     |
-| Content Cell  | 1 | $279.99      | Rationale     |
+| Samsung 990 Pro 1TB Storage | 1 | $89.99   | Rationale     |
+| MSI GeForce RTX 3060 Ventus 2X 12GB video card  | 1 | $279.99      | Rationale     |
 | Montech XR ATX Case | 1 | $73.55   | Rationale     |
 | Total Cost    |    1056.01       |               |               |   
