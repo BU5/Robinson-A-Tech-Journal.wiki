@@ -69,3 +69,24 @@ The operating system is responsible for:
 Tracking used and free memory
 providing memory for new processes
 The OS partitions its memory so that multiple programs can use it
+
+week 6
+Monday, October 6th
+
+*File Manager*
+
+A utility that performs functions related to file management. Some of
+the file management functions that a file manager performs are displaying a list of files
+on a storage medium; organizing files in folders; copying, renaming, deleting, moving,
+and sorting files and folders; and creating shortcuts. A folder is a specific named location
+on a storage medium.
+
+*Pick one of these tools available in the System Management console (Task Scheduler, Event Viewer, Shared Folders). Do you think you would find it useful when doing your day-to-day computing tasks? Why or why not?*
+
+
+I believe that I wouldn't personally be able to implement them into my daily computing tasks because of the way my brain works but I think that it could potentially be useful to others. 
+
+*What is the usefulness of a tool like Windows Task Manager? Have you ever used this tool in the past, and for what purposes?*
+
+
+I LOVE TASK MANAGER. If something isn't responding or or crashes? task manager force close. wanna close out background tasks? task manager force close. Wanna see what programs you have open? TASK MANAGER. great tool I use almost daily. 
