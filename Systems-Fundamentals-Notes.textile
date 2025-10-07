@@ -73,6 +73,11 @@ The OS partitions its memory so that multiple programs can use it
 week 6
 Monday, October 6th
 
+Disk Cleanup
+A disk cleanup utility searches for and removes unnecessary files. Unnecessary files may
+include downloaded program files, temporary Internet files, deleted files, and unused
+program files. Operating systems, such as Windows, include a disk cleanup utility built in  
+
 *File Manager*
 
 A utility that performs functions related to file management. Some of
