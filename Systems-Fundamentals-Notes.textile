@@ -84,8 +84,15 @@ A utility that performs functions related to file management. Some of
 the file management functions that a file manager performs are displaying a list of files
 on a storage medium; organizing files in folders; copying, renaming, deleting, moving,
 and sorting files and folders; and creating shortcuts. A folder is a specific named location
+
+*Task Manager*
+
+Windows-based tool, displays applications currently loaded into memory, apps running, and check memory details. I have task manager pinned on my taskbar, but you can open it via searching it in the bottom left of your task bar, or right clicking your task bar. When an application crashes or stops responding, you can use task manager to "kill" the task and force quit it. 
 on a storage medium.
 
+*Windows Boot Process Overview*
+
+When a computer boots after turning on the power, it searches for your OS (windows is what I use). Windows is the most commonly used and can be booted using several methods. depending on the boot order set, your OS looks for different components in a certain order. 
 *Pick one of these tools available in the System Management console (Task Scheduler, Event Viewer, Shared Folders). Do you think you would find it useful when doing your day-to-day computing tasks? Why or why not?*
 
 
