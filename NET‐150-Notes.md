@@ -1,4 +1,4 @@
-Lab 1-1 1/19
+# **Lab 1-1 1/19**
 
 In this lab, I experimented with using the command prompt to ping other devices and examine the feedback from the pings.
 
