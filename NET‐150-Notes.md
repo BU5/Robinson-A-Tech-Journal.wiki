@@ -10,12 +10,16 @@ There was no lab specific extra questions on canvas for this lab.
 
 # **Lab 2-1 1/20**
 
-A brief (one sentence) summary describing what you did in the lab.
+In this lab, we used a software called "packet tracer" to build a simulated network and implement devices and cabling to our network.  
 
-Any commands or instructions that you found useful and will need to use again in the future.
-
-Any problems you ran into during the lab, and what troubleshooting steps you took to fix them.
+When using my VMs, I at first could not figure out how to get out of the windows 10 VM without restarting. Eventually I realized you need to press right control to exit your cursor out back onto your main computer. 
 
 How do you deploy workstations and switches in Packet Tracer?
+You click the section that holds that specific type of device or cable, and drag them onto the white board. 
+
 How do connect these devices with cables?
+
+You click on the lightning bolt, select the desired cable you want to use, then rightclick an item on the board to "plug in" the cord to the first device, and the same thing for the other, choosing which "port" it goes into. 
+
 How do you access the command-line terminal on a Packet Tracer PC?
+You goto the "PC0" window, click on "desktop" header, then click the command prompt icon. 
