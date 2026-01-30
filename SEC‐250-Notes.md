@@ -3,7 +3,7 @@ SEC-250 Prof Patnode
 Secret words: 
 Week 1: Cybersecurity
 Week 2: Is 
-Week 3:
+Week 3: Not
 Week 4:
 Week 5:
 
