@@ -54,9 +54,10 @@ Using code and running commands, found out missing pieces of a case file on Dwak
 <img width="824" height="379" alt="{43099316-7D75-4F9A-8978-72A333A317F7}" src="https://github.com/user-attachments/assets/c2798608-86d5-4e72-bdf3-ae25d6e3556f" />
 
 2. created a new user named ../resources to load the file to the resources directory
+
 <img width="1238" height="416" alt="{F7B9F8D6-B01C-4A4D-9264-CF1510C0AE34}" src="https://github.com/user-attachments/assets/741af274-471d-40a5-8fd9-9ecb157257bc" />
 
-3. upon clicking the "upload" button, it overloads the server and the server crashes. Successfull DoS!
+3. upon clicking the "upload" button, it overloads the server and the server crashes. Successful DoS!
 
 <img width="535" height="283" alt="{61DF5437-C3AF-467C-B64F-3FF87103092C}" src="https://github.com/user-attachments/assets/a82dd417-e6d1-4b5b-8331-4fe69604a158" />
  
