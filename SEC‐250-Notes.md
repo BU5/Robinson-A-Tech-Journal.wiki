@@ -26,7 +26,7 @@ Using code and running commands, found out missing pieces of a case file on Dwak
 <img width="515" height="198" alt="{ACC9B9DB-8656-4FF0-8A3F-173EF45C7405}" src="https://github.com/user-attachments/assets/e39358fa-face-494f-a104-076aae5dff76" />
 
 
-**2 - Elevating Priveleges**
+**2 - Elevating Privileges**
 
 1. Navigated to https://google-gruyere.appspot.com/391344454784117426648855720487095419643/saveprofile?action=update&is_admin=True&uid=username where "username" is my username 
 
@@ -61,4 +61,64 @@ Using code and running commands, found out missing pieces of a case file on Dwak
 
 <img width="535" height="283" alt="{61DF5437-C3AF-467C-B64F-3FF87103092C}" src="https://github.com/user-attachments/assets/a82dd417-e6d1-4b5b-8331-4fe69604a158" />
  
+**5 - XXSI**
 
+1. Created an html file including code to run script from another domain
+<img width="602" height="213" alt="{7A0A2D24-5C88-4168-AC35-5864E237E010}" src="https://github.com/user-attachments/assets/aa7bd398-1c34-4846-9dee-8f0a73872ca4" />
+
+2. Opened the html file from file explorer, and after it executed, I got the popup with no secret snippet.
+
+<img width="471" height="165" alt="{4581D3BA-BEF5-4815-BA6D-F46DA46FF571}" src="https://github.com/user-attachments/assets/395bcc52-d3ee-4493-9a8e-35f8740a8bd0" />
+
+
+3. I troubleshooted, and altered the code url slightly, and then it worked. 
+
+<img width="1210" height="60" alt="{DD11E361-6EA0-4179-A995-ED102B37A59C}" src="https://github.com/user-attachments/assets/e3ef586b-f99d-42b8-a9db-47bed7fff8a7" />
+
+**6 - DoS quit the server**
+
+1. Because of a bug, I can make a request to https://google-gruyere.appspot.com/501389938432629874294260482699884792328/quitserver and the server quits. Normally, you should need to be logged in with admin permissions, but /quitserver isnt in protected URLS, allowing anyone to execute it.
+
+<img width="756" height="116" alt="{1CC38B4C-91D9-44DC-849A-000047059652}" src="https://github.com/user-attachments/assets/59e9a331-ff58-4972-8909-0daaf9a640b4" />
+
+
+**7 -  Reflected XSS**
+
+1. Created a url (https://google-gruyere.appspot.com/501389938432629874294260482699884792328/<script>alert(1)</script>) that restarts the server, forces the user to refresh, and then prompts them with an alert.
+
+2. I convinced "bob" to click the link, and he saw this alert: 
+
+<img width="465" height="155" alt="{4C446F20-E618-4DF3-BD21-9196FC37FD3B}" src="https://github.com/user-attachments/assets/034cc439-a9b9-4371-8ef4-4a349aa6be90" />
+
+
+**8 - Phishing via AJAX**
+
+1. Created an account with the username "menu-right", and then added a snippet with script that adds fake sign in and sign up buttons identical to the normal ones that take you to evil.example.com, a super scary malicious website.
+
+<img width="1253" height="581" alt="{08A46A45-ABD7-43AD-A4FB-F7793B0813B5}" src="https://github.com/user-attachments/assets/1826d36a-7f04-4e98-b142-626318ec74f1" />
+
+2. I am a silly guy, and accidentally clicked the sign in button, and got taken to evil.example.com. Oh No! 
+
+<img width="1236" height="764" alt="{E7326D53-923B-47FB-8542-12D53D7236B5}" src="https://github.com/user-attachments/assets/c70e9291-c997-45d9-a7d0-7c9f57598ceb" />
+
+**9 - Info Disclosure #1** 
+
+1. navigated to the debug dump page; https://google-gruyere.appspot.com/501389938432629874294260482699884792328/dump.gtl 
+
+<img width="1295" height="874" alt="image" src="https://github.com/user-attachments/assets/07d5bd24-251e-4ac4-84cf-0cc28cb3d8c6" />
+
+I was able to view the username and password privilege level, secret snippets, and page url for every user I had ever created on gruyere. 
+
+**10 - Stored XXS**
+
+1. created a snippet with code 
+
+<img width="662" height="291" alt="image" src="https://github.com/user-attachments/assets/e9ecbdb0-6bc5-4cff-b69a-6cf5e791ec9e" />
+
+2. I now have a "read this!" button next to my snippet
+
+<img width="1215" height="346" alt="image" src="https://github.com/user-attachments/assets/4648de09-45b1-43df-a30f-3bb7b20f04e0" />
+
+3. If I hover over/click it, I get prompted with an alert. 
+
+<img width="930" height="389" alt="image" src="https://github.com/user-attachments/assets/c35eb7a9-5e7b-4118-bd5e-77b6dbf20aeb" />
