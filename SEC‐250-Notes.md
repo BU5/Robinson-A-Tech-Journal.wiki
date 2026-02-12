@@ -5,7 +5,12 @@ Week 1: Cybersecurity
 Week 2: Is 
 Week 3: Not
 Week 4: Trusting
-Week 5:
+Week 5: Printers
+Week 6:
+Week 7:
+Week 8:
+Week 9: 
+Week 10: 
 
 1/22/26 Thursday 
  
