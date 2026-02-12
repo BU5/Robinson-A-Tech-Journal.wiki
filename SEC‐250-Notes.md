@@ -14,7 +14,7 @@ Using code and running commands, found out missing pieces of a case file on Dwak
 
 # **Gruyere Class Activity 2/9**
 
-** 1 - File Upload XSS**
+**1 - File Upload XSS**
 
 1. Created HTML file
 <img width="358" height="170" alt="{93D07F7F-3ADC-4941-A5A2-C40439F79495}" src="https://github.com/user-attachments/assets/fe86a467-bc67-4d4f-b565-835d3e675811" />
