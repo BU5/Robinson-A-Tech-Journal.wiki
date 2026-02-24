@@ -23,3 +23,14 @@ You click on the lightning bolt, select the desired cable you want to use, then 
 
 How do you access the command-line terminal on a Packet Tracer PC?
 You goto the "PC0" window, click on "desktop" header, then click the command prompt icon. 
+
+# **Lab 7-1 Intro to Tracert**
+
+In this lab, I learned how to use the tracert command on cmd prompt, and examine the results of the command on wireshark.
+
+tracert (insert ip address here) was a useful command, and I think it will prove to be useful in future labs. 
+
+I did not run into any issues or problems with the lab, it was relatively straight forward.
+
+traceroute finds the path of routers between a source and destination IP by sending packets over and over, each one with an increasing the TTL of each packet by 1 with every new one sent. By doing this, the packets continue to keep hopping to the next IP address until it finds the requested destination, or runs out of hops to make. 
+
