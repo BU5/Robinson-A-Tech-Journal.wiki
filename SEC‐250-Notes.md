@@ -127,3 +127,14 @@ I was able to view the username and password privilege level, secret snippets, a
 3. If I hover over/click it, I get prompted with an alert. 
 
 <img width="930" height="389" alt="image" src="https://github.com/user-attachments/assets/c35eb7a9-5e7b-4118-bd5e-77b6dbf20aeb" />
+
+--------- Reflection Questions ----------
+Challenge 1 Reflection Question Responses:
+Look at the [OWASP Top 10](https://owasp.org/Top10/2025/) site; what categories would the vulnerabilities you found fit into, if any?
+Response: The categories of vulnerabilities I found I think fit into [A02:2025 - Security Misconfiguration] , and [A06:2025 - Insecure Design] due to the fact we were able to manipulate the site in the manner we did. 
+
+What kind of impact could this vulnerability have?
+Response: On a normal site that isn't the google gruyere site, misconfigured security settings and an insecure design interface could lead to a devastating cyber attack, which would have a substantial financial and systematic impact. 
+
+How would you fix this vulnerability?
+Response: I would hire someone to pen test my site and figure out what in my security settings and design is insecure and insufficient. Upon figuring out what my vulnerabilities are, I would take the necessary proper measures to ensure everything is secure and properly configured for maximum security.  
