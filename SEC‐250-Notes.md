@@ -7,8 +7,8 @@ Week 3: Not
 Week 4: Trusting
 Week 5: Printers,
 Week 6: Cameras,
-Week 7:
-Week 8:
+Week 7: Brand
+Week 8: New
 Week 9: 
 Week 10: 
 
