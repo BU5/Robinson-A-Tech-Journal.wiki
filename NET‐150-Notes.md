@@ -26,11 +26,11 @@ You goto the "PC0" window, click on "desktop" header, then click the command pro
 
 # **Lab 4-2 Intro to subnetting**
 
-Lab reflection
+After completing 4-1, I had the required addresses, so it was pretty easy to fill out the starter file by adding the PCs and configuring them. As I configured the PCs I began to understand how default gateways, first, and last addresses work a bit better.
 
-difficulties
+Because I did this lab late for half credit, I already had some of the knowledge to do this. I didn't run into any difficulties either, because I had all of the necessary info to complete it from lab 4-1. 
 
-new tools/items, how to use pdus
+Using PDUs to see if the network is functioning properly was pretty cool to be able to do, and it is relatively straight forward. you click the envelope with the + sign, then click the device you want to send from, and then the one you want to recieve. from there, let it run once, then run it again since the first attempt almost always fails. 
 
 # **Lab 5-1 Routing Lab**
 
