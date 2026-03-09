@@ -34,3 +34,12 @@ I did not run into any issues or problems with the lab, it was relatively straig
 
 traceroute finds the path of routers between a source and destination IP by sending packets over and over, each one with an increasing the TTL of each packet by 1 with every new one sent. By doing this, the packets continue to keep hopping to the next IP address until it finds the requested destination, or runs out of hops to make. 
 
+# **Lab 5-1 Routing Lab**
+
+In this lab, I configured a basic network with 3 different subnets, all connected to a main router. I followed ip traffic after running a few commands to understand more about how IP headers change as they traverse through the router. 
+
+show ip route was useful to find the right destination for the packet. 
+
+I did not run into any issues, and I also think I am starting to get a little more comfortable with subnetting. 
+
+I connected to the router using copper straight-through cables connected from each respective PC to that subnet's switch, and from each switch to the router. Before doing any of that, I configured the router to have 3 active ethernet interfaces I could use to setup the network. 
