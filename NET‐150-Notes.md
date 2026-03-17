@@ -52,3 +52,16 @@ I did not run into any issues or problems with the lab, it was relatively straig
 
 traceroute finds the path of routers between a source and destination IP by sending packets over and over, each one with an increasing the TTL of each packet by 1 with every new one sent. By doing this, the packets continue to keep hopping to the next IP address until it finds the requested destination, or runs out of hops to make. 
 
+# **Lab 9-1 RIP Lab**
+
+In this lab, I learned how to setup and use RIP v2 in the CLI terminal for each router, and then observe/analyze the PDU details for each rip trace packet. 
+
+I did not run into any issues or problems, going through it and following along as we did it in class helped me understand what we were doing pretty well, and I was able to figure out all of the parts. 
+
+To configuring RIPv2 on Packet Tracer, you type the following commands:
+enable 
+config terminal 
+router rip
+version 2
+network <IP address(s) of networks directly connected to the router>
+Include any troubleshooting steps you had to take
