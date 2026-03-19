@@ -52,6 +52,15 @@ I did not run into any issues or problems with the lab, it was relatively straig
 
 traceroute finds the path of routers between a source and destination IP by sending packets over and over, each one with an increasing the TTL of each packet by 1 with every new one sent. By doing this, the packets continue to keep hopping to the next IP address until it finds the requested destination, or runs out of hops to make. 
 
+# **Lab 8-2 Static Routes**
+
+In this lab, I set up 2 routers with several subnets, and then used static routing to allow the different PCs to be able to send packets to each other.
+
+I ran into a lot of issues with packet tracer not saving my work properly, and I had to re-enter the gateway, ip, mask, etc for most of the devices several times. I then had issues getting the packets to send, because I had a few typos amongst the file that took me a while to find before I fixed it and got it working. 
+
+to set up static routing on Edge Routers, you click on the router and then navigate to config. Then click "static" from the options on the left. You then type in the address and subnet mask, and next hop of the route you want, and hit "add". you can also manually type out the comman in the CLI terminal via enable, config terminal, and then "ip route" followed by the above information in order.
+
+
 # **Lab 9-1 RIP Lab**
 
 In this lab, I learned how to setup and use RIP v2 in the CLI terminal for each router, and then observe/analyze the PDU details for each rip trace packet. 
