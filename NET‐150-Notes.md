@@ -74,3 +74,13 @@ router rip
 version 2
 network <IP address(s) of networks directly connected to the router>
 Include any troubleshooting steps you had to take
+
+# **Lab 9-2 OSPF w/ Packet Tracer**
+
+In this lab, I set up routes using ospf, 
+
+
+
+entry for configuring OSPFv2 on Cisco
+
+At first, I accidentally put the area as area 1 not 0, so I was recieving error messages constantly until I realized and fixed the command in the CLI terminal. 
