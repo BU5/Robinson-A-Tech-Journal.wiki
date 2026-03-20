@@ -67,12 +67,12 @@ In this lab, I learned how to setup and use RIP v2 in the CLI terminal for each 
 
 I did not run into any issues or problems, going through it and following along as we did it in class helped me understand what we were doing pretty well, and I was able to figure out all of the parts. 
 
-To configuring RIPv2 on Packet Tracer, you type the following commands:
-enable 
-config terminal 
-router rip
-version 2
-network <IP address(s) of networks directly connected to the router>
+To configuring RIPv2 on Packet Tracer, you type the following commands in order:
+- enable
+- config terminal 
+- router rip
+- version 2
+- network <IP address(s) of networks directly connected to the router>
 Include any troubleshooting steps you had to take
 
 # **Lab 9-2 OSPF w/ Packet Tracer**
@@ -82,9 +82,9 @@ In this lab, I enabled and set up OSPF on 3 routers, and then examined the route
 
 To configure OSPFv2 on Cisco: 
 in the CLI terminal;
-enable
-config terminal
-router ospf 1
-network <network address> <mask> area <area #>
+- enable
+- config terminal
+- router ospf 1
+- network <network address> <mask> area <area #>
 
 At first, I accidentally put the area as area 1 not 0, so I was recieving error messages constantly until I realized and fixed the command in the CLI terminal. 
