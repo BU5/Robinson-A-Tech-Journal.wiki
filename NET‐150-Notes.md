@@ -77,10 +77,14 @@ Include any troubleshooting steps you had to take
 
 # **Lab 9-2 OSPF w/ Packet Tracer**
 
-In this lab, I set up routes using ospf, 
+In this lab, I enabled and set up OSPF on 3 routers, and then examined the routes and the router's neighbors to analyze the directly connected routes. 
 
 
-
-entry for configuring OSPFv2 on Cisco
+To configure OSPFv2 on Cisco: 
+in the CLI terminal;
+enable
+config terminal
+router ospf 1
+network <network address> <mask> area <area #>
 
 At first, I accidentally put the area as area 1 not 0, so I was recieving error messages constantly until I realized and fixed the command in the CLI terminal. 
