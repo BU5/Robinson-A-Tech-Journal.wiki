@@ -102,3 +102,9 @@ To enter simulation mode in packet tracer, you click the "simulation" button in 
 How do you set which types of packets you want to see in Simulation Mode?
 
 To set which types of packets you want to see in Simulation Mode, you click "edit filters" in the bottom right in sim mode, then deselect every option except the types of packets you want to track. 
+
+# **Lab 10-2 Observing ARP in packet tracer**
+
+In this lab, 
+
+I did not run into any issues or problems during this lab. 
