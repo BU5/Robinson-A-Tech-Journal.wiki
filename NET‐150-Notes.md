@@ -88,3 +88,17 @@ in the CLI terminal;
 - network <network address> <mask> area <area #>
 
 At first, I accidentally put the area as area 1 not 0, so I was recieving error messages constantly until I realized and fixed the command in the CLI terminal. 
+
+# **Lab 10-1 Simple Routing Lab**
+
+In this lab, I configured the IPs, masks, and default gateways for 3 pcs on a multilayer switch to allow each PC to ping eachother. 
+
+I did not run into any issues or problems. 
+
+To set the IP and subnet mask on different interfaces of a multilayer switch, I navigated to the config tab, and then clicked on each ethernet port that the PCs were connected to, and typed in the necessary information for each port.
+
+To enter simulation mode in packet tracer, you click the "simulation" button in the bottom right of the packet tracer window. 
+
+How do you set which types of packets you want to see in Simulation Mode?
+
+To set which types of packets you want to see in Simulation Mode, you click "edit filters" in the bottom right in sim mode, then deselect every option except the types of packets you want to track. 
