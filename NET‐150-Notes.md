@@ -110,3 +110,10 @@ In this lab, I configured a switch with 4 PCs, assigning IP addresses and then p
 While using the show mac-address-table command, the table wasnt showing me all 4, instead only 2. I eventually figured out the issue, which was that I needed to ping all 4 pcs before running the command, otherwise they dont show up on the switch's table  
 
 show mac-address-table in the CMD prompt on the switch shows its routing table
+
+# **Lab 10-3 Simple Network in Packet Tracer**
+
+Using simulation mode allows you to see the packets traverse between devices in real time, and inspect inbound/outbound packet details at each hop. 
+
+
+To save your configuration on a router, go to the config tab, then click settings in the left side, then click “save nvram” button.
