@@ -105,6 +105,8 @@ To set which types of packets you want to see in Simulation Mode, you click "edi
 
 # **Lab 10-2 Observing ARP in packet tracer**
 
-In this lab, 
+In this lab, I configured a switch with 4 PCs, assigning IP addresses and then pinging each one to find their MAC addresses in the switch's table. 
 
-I did not run into any issues or problems during this lab. 
+While using the show mac-address-table command, the table wasnt showing me all 4, instead only 2. I eventually figured out the issue, which was that I needed to ping all 4 pcs before running the command, otherwise they dont show up on the switch's table  
+
+show mac-address-table in the CMD prompt on the switch shows its routing table
