@@ -9,7 +9,7 @@ Week 5: Printers,
 Week 6: Cameras,
 Week 7: Brand
 Week 8: New
-Week 9: Brand
+Week 9: Brand (Or)
 Week 10: 
 
 1/22/26 Thursday 
