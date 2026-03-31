@@ -117,3 +117,11 @@ Using simulation mode allows you to see the packets traverse between devices in 
 
 
 To save your configuration on a router, go to the config tab, then click settings in the left side, then click “save nvram” button.
+
+# **Lab 11-1 VLANs**
+
+In this lab, I configured switches to support multiple VLANS, learned how to and setup trunk ports for the switches, and completed successful PDU pings once everything was successfully configured. 
+
+for configuring an interface on an Access Port, you go to config, then click VLAN database, add the VLAN # and name, then add it. Then, for the ports you go to config, click the drop down menu that says vlan, and select the VLAN you want for that port.
+
+For configuring an anterface on a Trunk Port, you click the access dropdown and click trunk, then from the vlan option drop down menu, select as many VLANs as you want for that port. 
