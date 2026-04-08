@@ -9,11 +9,12 @@ Week 5: Printers,
 Week 6: Cameras,
 Week 7: Brand
 Week 8: New
-Week 9: Brand (Or)
-Week 10: 
+Week 9: Users
+Week 10: Or
 Week 11: Accounts,
 Week 12:
-Week
+Week 13:
+Week 14:
 
 1/22/26 Thursday 
  
