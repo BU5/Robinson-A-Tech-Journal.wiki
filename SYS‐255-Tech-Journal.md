@@ -55,16 +55,19 @@ Entered robinson.agresto-adm credentials, and successfully joined wks01 to the d
 * use the command 'sudo nmtui' and then use the arrow keys to navigate within the window
 * configured 'wired connection 1' to the following network specifications: IP Address to 10.0.5.3, netmask /24, Gateway to 10.0.5.2, DNS to 10.0.5.5, Search domains to robinson.local
 * use arrow keys to exit out of connection editing, and into 'set system hostname', then set hostname to dhcp01-robinson
+
 **Privileged User** 
 * use command 'sudo adduser rob' to add a new named user
 * use command 'sudo passwd rob', and then enter + retype the password you want to use
 * use command 'sudo usermod -aG wheel rob' to add my newly named user to the wheel group (admin privs in linux)
 * check if it worked by using 'groups' command 
+
 **DNS**
 * go into ad01 VM and open the server manager --> DNS tab on left hand collumn --> right click the server --> click 'DNS manager' option
 * click down the forward lookup zones folder and right-click on robinson.local --> new host (A or AAAA) option 
 * set the name to dhcp01-robinson and IP to 10.0.5.3, and check the box to make a PTR record --> add host button when done
---- **SSH** ---
+
+**SSH**
 * used command 'hostname' to show current host name
 * used command ssh rob@dhcp01-robinson and entered password 
 * successfully started an ssh session
