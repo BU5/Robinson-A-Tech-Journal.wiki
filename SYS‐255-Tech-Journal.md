@@ -71,3 +71,14 @@ Entered robinson.agresto-adm credentials, and successfully joined wks01 to the d
 * used command 'hostname' to show current host name
 * used command ssh rob@dhcp01-robinson and entered password 
 * successfully started an ssh session
+
+# **Securing SSH**
+To secure SSH from remote root access:
+* type 'sudo nano /etc/ssh/sshd_config' to edit the sshd_config file
+* use the arrow keys to navigate down to the line that says 'PermitRootLogin' and change the field to 'no'
+* write it to the file, and then exit 
+* restart ssh by typing 'sudo systemctl restart sshd'
+
+The difference between /var/log/btmp and journalctl -u sshd is that:
+* /var/log/btmp records and logs all failed login attempts within a system, formatting it into binary
+* journalctl -u sshd records all types of output for sshd in a readable file
