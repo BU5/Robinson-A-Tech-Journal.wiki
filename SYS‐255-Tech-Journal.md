@@ -82,3 +82,36 @@ To secure SSH from remote root access:
 The difference between /var/log/btmp and journalctl -u sshd is that:
 * /var/log/btmp records and logs all failed login attempts within a system, formatting it into binary
 * journalctl -u sshd records all types of output for sshd in a readable file
+
+# **Lab 03 | Linux 9/20**
+
+* From ad01, go into server manager, then click local server, then click 'IE Enhanced security config' 
+
+<img width="1285" height="533" alt="image" src="https://github.com/user-attachments/assets/e4e5b63a-6ada-459a-9768-3afeeb447853" />
+<img width="543" height="566" alt="image" src="https://github.com/user-attachments/assets/7da12f62-49b9-4325-b70b-4e1a16625915" />
+
+install puTTY from explorer on the VM; 
+<img width="617" height="566" alt="image" src="https://github.com/user-attachments/assets/4d7924dd-b474-4809-8967-46b35eaf5627" />
+
+Open PuTTY, then type the host into the box and click 'open'
+<img width="464" height="458" alt="image" src="https://github.com/user-attachments/assets/7e7ab0fc-796e-470b-b7b1-3571d9a626a2" />
+
+* input the password for the ssh session
+* type 'pwd && hostname && whoami' to confirm the ssh is correct and working
+* install the DHCP server by using command 'sudo dnf install -y dhcp-server
+* enter root with 'sudo -i'
+* 'cp /etc/dhcpd.conf /etc/dhcp/dhcpd.conf.bak'
+* then edit it by doing 'vi (or nano) /etc/dhcp/dhcpd.conf
+* CAREFULLY type exactly as pictured below, and dont forget the } bracket at the end of the file
+<img width="548" height="311" alt="image" src="https://github.com/user-attachments/assets/e4b0f4b1-1a87-4433-ba5f-5f46ab9e5bdf" />
+
+* start dhcp with command 'systemctl start dhcpd' 
+(the last D in dhcpD stands for Daemon, meaning service in linux talk)
+
+* Enable dhcp to start on boot with 'systemctl enable dhcpd'
+* from root, do the following commands;
+<img width="408" height="61" alt="image" src="https://github.com/user-attachments/assets/f8348982-91c3-4b09-bc56-3b036b4fcffe" />
+
+* Rerun 'firewall-cmd --list-all' and make sure it looks like this; 
+
+<img width="449" height="272" alt="image" src="https://github.com/user-attachments/assets/bab24cc7-fc97-4c8f-b8ed-c5af16044334" />
