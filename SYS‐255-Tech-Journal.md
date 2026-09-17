@@ -83,7 +83,7 @@ The difference between /var/log/btmp and journalctl -u sshd is that:
 * /var/log/btmp records and logs all failed login attempts within a system, formatting it into binary
 * journalctl -u sshd records all types of output for sshd in a readable file
 
-# **Lab 03 | Linux 9/20**
+# **Lab 04 | DHCP 9/21**
 
 * From ad01, go into server manager, then click local server, then click 'IE Enhanced security config' 
 
@@ -115,3 +115,16 @@ Open PuTTY, then type the host into the box and click 'open'
 * Rerun 'firewall-cmd --list-all' and make sure it looks like this; 
 
 <img width="449" height="272" alt="image" src="https://github.com/user-attachments/assets/bab24cc7-fc97-4c8f-b8ed-c5af16044334" />
+
+* type 'exit' once to leave root, then 'exit' again to get out of PuTTY and end the SSH session
+
+_**-----WIndows DHCP ------**_
+
+* go into VM wks01-robinson.agresto and open Control Panel
+* navigate according to the arrows:
+<img width="814" height="295" alt="image" src="https://github.com/user-attachments/assets/8f4bbbd1-63a8-4403-89d0-31a5cfba7aec" />
+* Click 'properties' 
+<img width="369" height="457" alt="image" src="https://github.com/user-attachments/assets/c3419e0a-ea7b-462b-b528-0c7b2377d94d" />
+
+* change the IPv4 properties to have the IP and DNS server addresses obtained automatically;
+<img width="389" height="447" alt="image" src="https://github.com/user-attachments/assets/1d0ecf85-4adb-4755-a5de-e846260d9288" />
