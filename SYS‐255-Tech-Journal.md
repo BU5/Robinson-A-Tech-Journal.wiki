@@ -131,27 +131,12 @@ _**-----WIndows DHCP ------**_
 
 # **Lab 6 | Server Core & Remote Admin Tools 10/12**
 
-Here is a complete, copy-paste-ready Markdown document formatted specifically for your GitHub tech journal, complete with step-by-step instructions, configuration details, and image references matching your deliverables.
+Objective
 
----
-
-```markdown
-# Tech Journal: Windows Server Core Administration & GPO Network Drive Mapping
-
-**Author:** Robinson Agresto  
-**Course:** SYS-255  
-**Date:** October 9, 2026 (Updated: October 12, 2026)  
-**Domain:** `robinson.local`  
-**Target Server:** `FS01-ROBINSON` (`10.0.5.8`)  
-
----
-
-## Objective
 Configure Windows Server Core (`FS01-ROBINSON`), establish centralized management via Server Manager and File Server Resource Manager (FSRM), setup folder sharing with NTFS/Share permissions, and deploy a Group Policy Object (GPO) to map the `S:` drive to `\\fs01-robinson\Sales` for members of the `Sales-Users` security group.
 
 ---
-
-## Step-by-Step Implementation & Deliverables
+Step-by-Step Implementation & Deliverables
 
 ### Deliverable 1: Initial Server Core Configuration (`sconfig`)
 Configured network adapter settings, updated computer name, set update preferences, and joined the server to the Active Directory domain `robinson.local`.
@@ -161,33 +146,37 @@ Configured network adapter settings, updated computer name, set update preferenc
 * **Static IP:** `10.0.5.8 /24`
 * **Preferred DNS:** `10.0.5.6` (AD02)
 
-![Server Core sconfig Settings](./images/sconfig_overview.png)
-![Server Core Network Adapter Settings](./images/sconfig_network.png)
+Server Core sconfig Settings 
+<img width="373" height="239" alt="image" src="https://github.com/user-attachments/assets/87710f45-6055-46e4-9a49-12b92d2a7bb3" />
+
+Server Core Network Adapter Settings
+<img width="374" height="250" alt="image" src="https://github.com/user-attachments/assets/99caacdf-fcf2-4a15-90aa-a81ca7617628" />
+
 
 ---
-
-### Deliverable 2: Remote Server Management Verification
+Deliverable 2: Remote Server Management Verification
 Verified remote management capabilities by connecting to `FS01-ROBINSON` from the primary Domain Controller (`AD02-ROBINSON`) via Server Manager.
 
 * Both `AD02-ROBINSON` (`10.0.5.6`) and `FS01-ROBINSON` (`10.0.5.8`) report **Online** manageability status in Server Manager.
 
-![Server Manager All Servers View](./images/server_manager_all_servers.png)
+Server Manager All Servers View
+<img width="264" height="175" alt="image" src="https://github.com/user-attachments/assets/257ec2c0-b5eb-49b7-9667-a292d141159a" />
 
 ---
-
-### Deliverable 3: Remote FSRM & Share Provisioning
+Deliverable 3: Remote FSRM & Share Provisioning
 Configured File Server Resource Manager (FSRM) remotely from `ad-assessment` targeting `fs01-robinson.robinson.local` and provisioned the Sales share.
 
 * **Local Share Path:** `C:\Shares\Sales`
 * **Remote UNC Path:** `\\fs01-robinson\Sales`
 * **Description:** *Sales to make those Cyber Dollars!*
 
-![File Server Resource Manager Console](./images/fsrm_console.png)
-![Sales Share Creation Details](./images/sales_share_details.png)
+File Server Resource Manager Console 
+<img width="500" height="220" alt="image" src="https://github.com/user-attachments/assets/1c5fc704-6cdb-4733-a002-713e9350c642" />
+
 
 ---
 
-### Deliverable 4: Access Control & Permissions Testing
+Deliverable 4: Access Control & Permissions Testing
 Configured NTFS and Share permissions on `\\fs01-robinson\Sales` to ensure only authorized sales personnel have access.
 
 Steps Done:
@@ -200,10 +189,12 @@ Verification Results:
 * **Bob (Standard User):** Access denied when attempting to list or access `\\fs01-robinson\sales`.
 
 *Alice Read/Write Verification:*
-![Alice Read/Write Access Granted](./images/alice_access_verification.png)
+<img width="571" height="309" alt="image" src="https://github.com/user-attachments/assets/a2524bf8-81ec-4725-a1dd-7f02f48a8e5f" />
+
 
 *Bob Access Denied:*
-![Bob Access Denied](./images/bob_access_denied.png)
+<img width="470" height="173" alt="image" src="https://github.com/user-attachments/assets/81af9fb2-0539-4cdf-ae90-8cd84dc0c361" />
+
 
 ---
 Deliverable 5: Group Policy Mapped Drive Deployment
@@ -223,10 +214,12 @@ Ran `gpresult /r` on client workstation while logged in as `Alice`:
 3. Confirmed **sales share (S:)** appears in File Explorer under **This PC / Network locations**.
 
 *Resultant Set of Policy (`gpresult /r`):*
-![GPResult Verification Output](./images/gpresult_success.png)
+<img width="574" height="683" alt="image" src="https://github.com/user-attachments/assets/7d3c142a-415a-4ff9-84fa-4f45bb8f5e36" />
+
 
 *Mapped Drive File Explorer View:*
-![Mapped S Drive in File Explorer](./images/mapped_drive_explorer.png)
+
+<img width="562" height="369" alt="image" src="https://github.com/user-attachments/assets/28525f93-18be-4e2f-97a1-835c69c0260a" />
 
 ---------
 
