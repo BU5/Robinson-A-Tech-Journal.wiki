@@ -138,7 +138,7 @@ Configure Windows Server Core (`FS01-ROBINSON`), establish centralized managemen
 ---
 Step-by-Step Implementation & Deliverables
 
-### Deliverable 1: Initial Server Core Configuration (`sconfig`)
+Deliverable 1: Initial Server Core Configuration (`sconfig`)
 Configured network adapter settings, updated computer name, set update preferences, and joined the server to the Active Directory domain `robinson.local`.
 
 * **Computer Name:** `FS01-ROBINSON`
@@ -200,14 +200,14 @@ Verification Results:
 Deliverable 5: Group Policy Mapped Drive Deployment
 Created and linked a Group Policy Object (`S:\ drive map to \\fs01\sales`) to automatically map the `S:` drive to `\\fs01-robinson\Sales` for members of `Sales-Users` using Item-Level Targeting.
 
-#### GPO Configuration:
+GPO Configuration:
 * **GPO Name:** `S:\ drive map to \\fs01\sales`
 * **Target Path:** `User Configuration -> Preferences -> Windows Settings -> Drive Maps`
 * **Action:** Update
 * **Location:** `\\fs01-robinson\Sales`
 * **Item-Level Targeting:** `Security Group == DOMAIN\Sales-Users`
 
-#### Verification & RSOP:
+Verification & RSOP:
 Ran `gpresult /r` on client workstation while logged in as `Alice`:
 1. Confirmed GPO `S:\ drive map to \\fs01\sales` applied successfully under **Applied Group Policy Objects**.
 2. Verified `Sales-Users` security group membership under **USER SETTINGS**.
