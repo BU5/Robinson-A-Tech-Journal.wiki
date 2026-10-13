@@ -222,9 +222,28 @@ Ran `gpresult /r` on client workstation while logged in as `Alice`:
 <img width="562" height="369" alt="image" src="https://github.com/user-attachments/assets/28525f93-18be-4e2f-97a1-835c69c0260a" />
 
 ---------
-
-Key Troubleshooting Notes & Lessons Learned
+Troubleshooting Notes
 * **Time Synchronization:** Ensured all domain controllers, member servers, and workstations were synced to the same time source to prevent Kerberos authentication failures.
 * **Drive Mapping Scope:** Utilizing Item-Level Targeting via Group Policy Preferences prevents logon script overhead while ensuring non-sales users do not receive unnecessary drive allocations.
 
-```
+-------------- 
+Here is an **"Extended Analysis & Deep Dive"** section designed to append directly to the end of your GitHub tech journal. It dives deeper into the concepts underlying your lab—specifically addressing security best practices, Active Directory mechanics, and enterprise-scale considerations.
+
+---
+Labs Topics Explored Further
+
+### Group Policy Preferences (GPP) vs. Legacy Logon Scripts
+While legacy environments frequently relied on PowerShell or Batch scripts (`net use S: \\fs01-robinson\Sales`) executed via GPO Logon Scripts, **Group Policy Preferences (GPP)** provides significant advantages:
+* **Item-Level Targeting (ILT):** Evaluates targeted attributes (e.g., AD Group membership, IP ranges, OS version) client-side without launching external script engines, reducing logon latency.
+* **State Enforcement:** By utilizing the **Update** or **Replace** actions, GPP enforces drive consistency on every background policy refresh (default: every 90 minutes with a random 30-minute offset), automatically restoring broken or manually disconnected drives.
+* **Maintainability:** Eliminates the maintenance overhead and risk of hardcoded scripts in `SYSVOL`.
+
+### File Server Resource Manager (FSRM) & Security Best Practices
+FSRM provides centralized administrative oversight for Windows file infrastructures:
+* **Quota Management:** Prevents single departments from consuming entire storage volumes by applying soft or hard storage limits on `C:\Shares\Sales`.
+* **File Screening & Ransomware Defense:** FSRM can be configured to block specific extensions (e.g., `.crypto`, `.locky`, or executable files like `.exe` and `.bat`) from being written to network shares, serving as an effective automated layer against malicious encryption activity.
+
+Permission Architecture: Access-Based Enumeration (ABE)
+To complement Item-Level Targeting, enterprise file shares should combine **NTFS Permissions** and **Share Permissions** with **Access-Based Enumeration (ABE)**:
+* **How ABE Works:** When enabled on `\\fs01-robinson\Sales`, Windows hides files and subfolders from users who do not have explicit **Read** permissions.
+* **Security Benefit:** Even if a non-sales user manually browses the share path, ABE ensures they cannot see the underlying folder hierarchy, reducing network reconnaissance risks and user confusion.
