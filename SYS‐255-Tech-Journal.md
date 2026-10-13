@@ -128,3 +128,110 @@ _**-----WIndows DHCP ------**_
 
 * change the IPv4 properties to have the IP and DNS server addresses obtained automatically;
 <img width="389" height="447" alt="image" src="https://github.com/user-attachments/assets/1d0ecf85-4adb-4755-a5de-e846260d9288" />
+
+# **Lab 6 | Server Core & Remote Admin Tools 10/12**
+
+Here is a complete, copy-paste-ready Markdown document formatted specifically for your GitHub tech journal, complete with step-by-step instructions, configuration details, and image references matching your deliverables.
+
+---
+
+```markdown
+# Tech Journal: Windows Server Core Administration & GPO Network Drive Mapping
+
+**Author:** Robinson Agresto  
+**Course:** SYS-255  
+**Date:** October 9, 2026 (Updated: October 12, 2026)  
+**Domain:** `robinson.local`  
+**Target Server:** `FS01-ROBINSON` (`10.0.5.8`)  
+
+---
+
+## Objective
+Configure Windows Server Core (`FS01-ROBINSON`), establish centralized management via Server Manager and File Server Resource Manager (FSRM), setup folder sharing with NTFS/Share permissions, and deploy a Group Policy Object (GPO) to map the `S:` drive to `\\fs01-robinson\Sales` for members of the `Sales-Users` security group.
+
+---
+
+## Step-by-Step Implementation & Deliverables
+
+### Deliverable 1: Initial Server Core Configuration (`sconfig`)
+Configured network adapter settings, updated computer name, set update preferences, and joined the server to the Active Directory domain `robinson.local`.
+
+* **Computer Name:** `FS01-ROBINSON`
+* **Domain:** `robinson.local`
+* **Static IP:** `10.0.5.8 /24`
+* **Preferred DNS:** `10.0.5.6` (AD02)
+
+![Server Core sconfig Settings](./images/sconfig_overview.png)
+![Server Core Network Adapter Settings](./images/sconfig_network.png)
+
+---
+
+### Deliverable 2: Remote Server Management Verification
+Verified remote management capabilities by connecting to `FS01-ROBINSON` from the primary Domain Controller (`AD02-ROBINSON`) via Server Manager.
+
+* Both `AD02-ROBINSON` (`10.0.5.6`) and `FS01-ROBINSON` (`10.0.5.8`) report **Online** manageability status in Server Manager.
+
+![Server Manager All Servers View](./images/server_manager_all_servers.png)
+
+---
+
+### Deliverable 3: Remote FSRM & Share Provisioning
+Configured File Server Resource Manager (FSRM) remotely from `ad-assessment` targeting `fs01-robinson.robinson.local` and provisioned the Sales share.
+
+* **Local Share Path:** `C:\Shares\Sales`
+* **Remote UNC Path:** `\\fs01-robinson\Sales`
+* **Description:** *Sales to make those Cyber Dollars!*
+
+![File Server Resource Manager Console](./images/fsrm_console.png)
+![Sales Share Creation Details](./images/sales_share_details.png)
+
+---
+
+### Deliverable 4: Access Control & Permissions Testing
+Configured NTFS and Share permissions on `\\fs01-robinson\Sales` to ensure only authorized sales personnel have access.
+
+Steps Done:
+1. Granted **Read/Write** access to user `Alice` (member of `Sales-Users`).
+2. Denied/Restricted access to user `Bob` (non-member).
+3. Executed command-line read/write verification on client workstation `WSK02`.
+
+Verification Results:
+* **Alice (Sales User):** Successfully created and read `hifromalice.txt` via command prompt.
+* **Bob (Standard User):** Access denied when attempting to list or access `\\fs01-robinson\sales`.
+
+*Alice Read/Write Verification:*
+![Alice Read/Write Access Granted](./images/alice_access_verification.png)
+
+*Bob Access Denied:*
+![Bob Access Denied](./images/bob_access_denied.png)
+
+---
+Deliverable 5: Group Policy Mapped Drive Deployment
+Created and linked a Group Policy Object (`S:\ drive map to \\fs01\sales`) to automatically map the `S:` drive to `\\fs01-robinson\Sales` for members of `Sales-Users` using Item-Level Targeting.
+
+#### GPO Configuration:
+* **GPO Name:** `S:\ drive map to \\fs01\sales`
+* **Target Path:** `User Configuration -> Preferences -> Windows Settings -> Drive Maps`
+* **Action:** Update
+* **Location:** `\\fs01-robinson\Sales`
+* **Item-Level Targeting:** `Security Group == DOMAIN\Sales-Users`
+
+#### Verification & RSOP:
+Ran `gpresult /r` on client workstation while logged in as `Alice`:
+1. Confirmed GPO `S:\ drive map to \\fs01\sales` applied successfully under **Applied Group Policy Objects**.
+2. Verified `Sales-Users` security group membership under **USER SETTINGS**.
+3. Confirmed **sales share (S:)** appears in File Explorer under **This PC / Network locations**.
+
+*Resultant Set of Policy (`gpresult /r`):*
+![GPResult Verification Output](./images/gpresult_success.png)
+
+*Mapped Drive File Explorer View:*
+![Mapped S Drive in File Explorer](./images/mapped_drive_explorer.png)
+
+---------
+
+Key Troubleshooting Notes & Lessons Learned
+* **Time Synchronization:** Ensured all domain controllers, member servers, and workstations were synced to the same time source to prevent Kerberos authentication failures.
+* **Drive Mapping Scope:** Utilizing Item-Level Targeting via Group Policy Preferences prevents logon script overhead while ensuring non-sales users do not receive unnecessary drive allocations.
+
+```
