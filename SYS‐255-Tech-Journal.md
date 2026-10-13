@@ -232,13 +232,13 @@ Here is an **"Extended Analysis & Deep Dive"** section designed to append direct
 ---
 Labs Topics Explored Further
 
-### Group Policy Preferences (GPP) vs. Legacy Logon Scripts
+Group Policy Preferences (GPP) vs. Legacy Logon Scripts
 While legacy environments frequently relied on PowerShell or Batch scripts (`net use S: \\fs01-robinson\Sales`) executed via GPO Logon Scripts, **Group Policy Preferences (GPP)** provides significant advantages:
 * **Item-Level Targeting (ILT):** Evaluates targeted attributes (e.g., AD Group membership, IP ranges, OS version) client-side without launching external script engines, reducing logon latency.
 * **State Enforcement:** By utilizing the **Update** or **Replace** actions, GPP enforces drive consistency on every background policy refresh (default: every 90 minutes with a random 30-minute offset), automatically restoring broken or manually disconnected drives.
 * **Maintainability:** Eliminates the maintenance overhead and risk of hardcoded scripts in `SYSVOL`.
 
-### File Server Resource Manager (FSRM) & Security Best Practices
+File Server Resource Manager (FSRM) & Security Best Practices
 FSRM provides centralized administrative oversight for Windows file infrastructures:
 * **Quota Management:** Prevents single departments from consuming entire storage volumes by applying soft or hard storage limits on `C:\Shares\Sales`.
 * **File Screening & Ransomware Defense:** FSRM can be configured to block specific extensions (e.g., `.crypto`, `.locky`, or executable files like `.exe` and `.bat`) from being written to network shares, serving as an effective automated layer against malicious encryption activity.
