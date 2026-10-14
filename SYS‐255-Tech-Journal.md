@@ -277,7 +277,7 @@ To confirm that you have successfully joined a domain, run;
 
 this will output all of the realms the user account is a member of.
 
-### Apache Installation & firewall-cmd config
+## Apache Installation & firewall-cmd config
 
 2. Install the Apache web server package
 ```dnf install -y httpd```
