@@ -248,7 +248,7 @@ To complement Item-Level Targeting, enterprise file shares should combine **NTFS
 * **How ABE Works:** When enabled on `\\fs01-robinson\Sales`, Windows hides files and subfolders from users who do not have explicit **Read** permissions.
 * **Security Benefit:** Even if a non-sales user manually browses the share path, ABE ensures they cannot see the underlying folder hierarchy, reducing network reconnaissance risks and user confusion.
 
-# **Apache Lab | 10/14**
+# **Apache Lab | 10/19**
 
 ## Domain Joining on Linux
 
