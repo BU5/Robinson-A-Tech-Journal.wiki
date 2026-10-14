@@ -247,3 +247,32 @@ Permission Architecture: Access-Based Enumeration (ABE)
 To complement Item-Level Targeting, enterprise file shares should combine **NTFS Permissions** and **Share Permissions** with **Access-Based Enumeration (ABE)**:
 * **How ABE Works:** When enabled on `\\fs01-robinson\Sales`, Windows hides files and subfolders from users who do not have explicit **Read** permissions.
 * **Security Benefit:** Even if a non-sales user manually browses the share path, ABE ensures they cannot see the underlying folder hierarchy, reducing network reconnaissance risks and user confusion.
+
+# **Apache Lab | 10/14**
+
+## Domain Joining on Linux
+
+1. Enter root so 'sudo' isn't needed each command
+sudo -i (enter password)
+
+2. Install the required packages
+dnf install -y realmd sssd adcli oddjob oddjob-mkhomedir samba-common-tools krb5-workstation
+
+realm join will fail if underlying client tools aren't installed. Packages such as sssd, adcli, oddjob, and oddjob-mkhomedir must be installed prior to attempting to domain join.
+
+3. Discover the domain and verify its reachability
+realm discover robinson.local
+
+4. Join the domain using a domain admin privileged account and credentials
+realm join --user=robinson.agresto-adm robinson.local
+(enter password for adm user)
+
+5. Permit domain account access
+realm permit --all
+
+To confirm that you have successfully joined a domain, run;
+realm list
+
+this will output all of the realms the user account is a member of.
+
+
