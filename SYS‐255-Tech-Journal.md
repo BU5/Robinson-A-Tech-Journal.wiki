@@ -256,23 +256,42 @@ To complement Item-Level Targeting, enterprise file shares should combine **NTFS
 sudo -i (enter password)
 
 2. Install the required packages
-dnf install -y realmd sssd adcli oddjob oddjob-mkhomedir samba-common-tools krb5-workstation
+```dnf install -y realmd sssd adcli oddjob oddjob-mkhomedir samba-common-tools krb5-workstation```
 
 realm join will fail if underlying client tools aren't installed. Packages such as sssd, adcli, oddjob, and oddjob-mkhomedir must be installed prior to attempting to domain join.
 
 3. Discover the domain and verify its reachability
-realm discover robinson.local
+```realm discover robinson.local```
 
 4. Join the domain using a domain admin privileged account and credentials
-realm join --user=robinson.agresto-adm robinson.local
+```realm join --user=robinson.agresto-adm robinson.local```
 (enter password for adm user)
 
 5. Permit domain account access
-realm permit --all
+
+```realm permit --all```
 
 To confirm that you have successfully joined a domain, run;
-realm list
+
+```realm list```
 
 this will output all of the realms the user account is a member of.
 
+### Apache Installation & firewall-cmd config
 
+2. Install the Apache web server package
+```dnf install -y httpd```
+
+3. Enable the service on boot and start immediately
+```systemctl enable --now httpd```
+
+4. Permanently open HTTP and HTTPS services / Ports in the firewall 
+```firewall-cmd --permanent --add-service=http --add-service=https``` OR
+```firewall-cmd --permanent --add-port=80/tcp --add-port=443/tcp```
+
+5. Reload firewall configuration to apply the made changes
+firewall-cmd --reload
+
+6. Check your active firewall rules to make sure services are operating and/or ports are open
+```firewall-cmd --list-all``` OR
+```firewall-cmd --list-ports```
